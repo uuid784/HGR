@@ -9,7 +9,6 @@ FILE_NAME = 'keypoints.csv'
 # 0 = Fist (Volume Mute), 1 = Thumbs Up (Volume Up), 2 = Open Palm (Volume Down)
 # You can add more later!
 
-
 # --- SETUP MEDIAPIPE ---
 mp_hands = mp.solutions.hands
 mp_drawing = mp.solutions.drawing_utils
